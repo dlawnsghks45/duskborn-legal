@@ -15,7 +15,11 @@
   }
   .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
   .brand { font-size: 28px; font-weight: 800; letter-spacing: 1px; margin: 0 0 4px; }
-  .sub { color: #9aa0a6; margin: 0 0 40px; font-size: 14px; }
+  .sub { color: #9aa0a6; margin: 0 0 24px; font-size: 14px; }
+  .langbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 32px; }
+  .langbar a { font-size: 13px; text-decoration: none; color: #9aa0a6; padding: 4px 12px; border: 1px solid #2a2e37; border-radius: 999px; }
+  .langbar a:hover { color: #6f9bff; border-color: #4c7dff; }
+  .langbar a.on { color: #fff; background: #4c7dff; border-color: #4c7dff; }
   a.card {
     display: block; text-decoration: none; color: inherit;
     background: #1a1d24; border: 1px solid #2a2e37; border-radius: 14px;
@@ -31,6 +35,8 @@
     a.card { background: #fff; border-color: #e3e6ea; }
     a.card:hover { background: #f0f4ff; }
     .foot { color: #98a0ab; }
+    .langbar a { color: #5f6673; border-color: #e3e6ea; }
+    .langbar a.on { color: #fff; }
   }
 </style>
 </head>
@@ -38,6 +44,12 @@
   <div class="wrap">
     <h1 class="brand">Duskborn</h1>
     <p class="sub">마이티스톤 게임즈 · 약관 및 정책 안내</p>
+    <div class="langbar">
+      <a class="on" href="index.html">한국어</a>
+      <a href="index.en.html">English</a>
+      <a href="index.ja.html">日本語</a>
+      <a href="index.zh.html">中文</a>
+    </div>
 
     <a class="card" href="terms.html">
       <h2>서비스 이용약관</h2>
