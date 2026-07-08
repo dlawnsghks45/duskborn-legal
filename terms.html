@@ -29,20 +29,32 @@
   .box dt:first-child { margin-top: 0; }
   .box dd { margin: 0 0 4px; }
   a { color: #6f9bff; }
-  .back { display: inline-block; margin-bottom: 24px; color: #9aa0a6; text-decoration: none; font-size: 14px; }
+  .back { display: inline-block; margin-bottom: 14px; color: #9aa0a6; text-decoration: none; font-size: 14px; }
   .back:hover { color: #6f9bff; }
+  .langbar { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 26px; }
+  .langbar a { font-size: 13px; text-decoration: none; color: #9aa0a6; padding: 4px 12px; border: 1px solid #2a2e37; border-radius: 999px; }
+  .langbar a:hover { color: #6f9bff; border-color: #4c7dff; }
+  .langbar a.on { color: #fff; background: #4c7dff; border-color: #4c7dff; }
   .foot { margin-top: 48px; color: #6b7178; font-size: 12px; }
   @media (prefers-color-scheme: light) {
     body { background: #f5f6f8; color: #22262e; }
     .meta, .box dt, .foot, .back { color: #5f6673; }
     h2 { border-top-color: #e3e6ea; }
     .box { background: #fff; border-color: #e3e6ea; }
+    .langbar a { color: #5f6673; border-color: #e3e6ea; }
+    .langbar a.on { color: #fff; }
   }
 </style>
 </head>
 <body>
   <div class="wrap">
     <a class="back" href="index.html">← 목록</a>
+    <div class="langbar">
+      <a class="on" href="terms.html">한국어</a>
+      <a href="terms.en.html">English</a>
+      <a href="terms.ja.html">日本語</a>
+      <a href="terms.zh.html">中文</a>
+    </div>
     <h1>Duskborn 서비스 이용약관</h1>
     <p class="meta">시행일: 2026년 7월 8일</p>
 
